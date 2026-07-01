@@ -1,4 +1,4 @@
-# Social Media Addiction Analysis - Part 1 (SQL)
+# Social Media Addiction Analysis 
 
 ## Descripción
 
